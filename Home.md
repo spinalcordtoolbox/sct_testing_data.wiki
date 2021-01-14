@@ -4,5 +4,5 @@ Welcome to the sct_testing_data wiki!
 
 Go in the sct_testing_data repository and run:
 ```bash
-distriploy --revision r20210114 release
+distriploy --revision rYYYYMMDD release
 ```
